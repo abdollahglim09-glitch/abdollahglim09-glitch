@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm Abdollah 
+# I'm Abdollah 
 
 ### Welcome to my GitHub Profile.
 
