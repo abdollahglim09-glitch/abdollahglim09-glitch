@@ -6,8 +6,4 @@
 
 ##  Currently Learning
 
-- Programming Fundamentals
 - Git & GitHub
-- Exploring Open Source
-
-</div>
